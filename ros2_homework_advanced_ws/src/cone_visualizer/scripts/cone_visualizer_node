@@ -1,0 +1,7 @@
+#!/usr/bin/env python3
+"""cone_visualizer_node 可执行入口。"""
+
+import sys
+from cone_visualizer.cone_visualizer_node import main
+
+sys.exit(main())

@@ -1,0 +1,82 @@
+[0.007s] Invoking command in '/home/hhl/Desktop/ros2/ros2_homework_basic_ws/build/ros2_homework_basic_package': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake /home/hhl/Desktop/ros2/ros2_homework_basic_ws/src/ros2_homework_basic_package -DCMAKE_INSTALL_PREFIX=/home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package
+[0.010s] CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.010s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.010s]   CMake.
+[0.010s] 
+[0.010s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.010s]   to tell CMake that the project requires at least <min> but has been updated
+[0.010s]   to work with policies introduced by <max> or earlier.
+[0.010s] 
+[0.011s] 
+[0.069s] -- The C compiler identification is GNU 12.3.0
+[0.127s] -- The CXX compiler identification is GNU 12.3.0
+[0.132s] -- Detecting C compiler ABI info
+[0.176s] -- Detecting C compiler ABI info - done
+[0.189s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.189s] -- Detecting C compile features
+[0.189s] -- Detecting C compile features - done
+[0.198s] -- Detecting CXX compiler ABI info
+[0.255s] -- Detecting CXX compiler ABI info - done
+[0.274s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.274s] -- Detecting CXX compile features
+[0.274s] -- Detecting CXX compile features - done
+[0.284s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.422s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[0.580s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.649s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.650s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.651s] -- Added test 'lint_cmake' to check CMake code style
+[0.651s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.652s] -- Added test 'xmllint' to check XML markup files
+[0.655s] -- Configuring done (0.6s)
+[0.657s] -- Generating done (0.0s)
+[0.658s] -- Build files have been written to: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/build/ros2_homework_basic_package
+[0.662s] Invoked command in '/home/hhl/Desktop/ros2/ros2_homework_basic_ws/build/ros2_homework_basic_package' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake /home/hhl/Desktop/ros2/ros2_homework_basic_ws/src/ros2_homework_basic_package -DCMAKE_INSTALL_PREFIX=/home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package
+[0.663s] Invoking command in '/home/hhl/Desktop/ros2/ros2_homework_basic_ws/build/ros2_homework_basic_package': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/hhl/Desktop/ros2/ros2_homework_basic_ws/build/ros2_homework_basic_package -- -j12 -l12
+[0.678s] Built target ament_cmake_python_copy_ros2_homework_basic_package
+[0.844s] running egg_info
+[0.845s] creating ros2_homework_basic_package.egg-info
+[0.845s] writing ros2_homework_basic_package.egg-info/PKG-INFO
+[0.845s] writing dependency_links to ros2_homework_basic_package.egg-info/dependency_links.txt
+[0.845s] writing top-level names to ros2_homework_basic_package.egg-info/top_level.txt
+[0.845s] writing manifest file 'ros2_homework_basic_package.egg-info/SOURCES.txt'
+[0.847s] reading manifest file 'ros2_homework_basic_package.egg-info/SOURCES.txt'
+[0.847s] writing manifest file 'ros2_homework_basic_package.egg-info/SOURCES.txt'
+[0.869s] Built target ament_cmake_python_build_ros2_homework_basic_package_egg
+[0.871s] Invoked command in '/home/hhl/Desktop/ros2/ros2_homework_basic_ws/build/ros2_homework_basic_package' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --build /home/hhl/Desktop/ros2/ros2_homework_basic_ws/build/ros2_homework_basic_package -- -j12 -l12
+[0.873s] Invoking command in '/home/hhl/Desktop/ros2/ros2_homework_basic_ws/build/ros2_homework_basic_package': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --install /home/hhl/Desktop/ros2/ros2_homework_basic_ws/build/ros2_homework_basic_package
+[0.875s] -- Install configuration: ""
+[0.875s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ros2_homework_basic_package/environment/pythonpath.sh
+[0.875s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ros2_homework_basic_package/environment/pythonpath.dsv
+[0.876s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/local/lib/python3.10/dist-packages/ros2_homework_basic_package-0.0.1-py3.10.egg-info
+[0.876s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/local/lib/python3.10/dist-packages/ros2_homework_basic_package-0.0.1-py3.10.egg-info/PKG-INFO
+[0.876s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/local/lib/python3.10/dist-packages/ros2_homework_basic_package-0.0.1-py3.10.egg-info/SOURCES.txt
+[0.876s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/local/lib/python3.10/dist-packages/ros2_homework_basic_package-0.0.1-py3.10.egg-info/top_level.txt
+[0.876s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/local/lib/python3.10/dist-packages/ros2_homework_basic_package-0.0.1-py3.10.egg-info/dependency_links.txt
+[0.876s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/local/lib/python3.10/dist-packages/ros2_homework_basic_package
+[0.876s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/local/lib/python3.10/dist-packages/ros2_homework_basic_package/__init__.py
+[0.876s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/local/lib/python3.10/dist-packages/ros2_homework_basic_package/figure8_node.py
+[0.900s] Listing '/home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/local/lib/python3.10/dist-packages/ros2_homework_basic_package'...
+[0.901s] Compiling '/home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/local/lib/python3.10/dist-packages/ros2_homework_basic_package/__init__.py'...
+[0.901s] Compiling '/home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/local/lib/python3.10/dist-packages/ros2_homework_basic_package/figure8_node.py'...
+[0.906s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/lib/ros2_homework_basic_package/figure8_node
+[0.907s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ros2_homework_basic_package/config
+[0.907s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ros2_homework_basic_package/config/figure8_params.yaml
+[0.907s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ros2_homework_basic_package/launch
+[0.907s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ros2_homework_basic_package/launch/figure8.launch.py
+[0.907s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ament_index/resource_index/package_run_dependencies/ros2_homework_basic_package
+[0.907s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ament_index/resource_index/parent_prefix_path/ros2_homework_basic_package
+[0.907s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ros2_homework_basic_package/environment/ament_prefix_path.sh
+[0.907s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ros2_homework_basic_package/environment/ament_prefix_path.dsv
+[0.907s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ros2_homework_basic_package/environment/path.sh
+[0.908s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ros2_homework_basic_package/environment/path.dsv
+[0.908s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ros2_homework_basic_package/local_setup.bash
+[0.908s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ros2_homework_basic_package/local_setup.sh
+[0.908s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ros2_homework_basic_package/local_setup.zsh
+[0.908s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ros2_homework_basic_package/local_setup.dsv
+[0.908s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ros2_homework_basic_package/package.dsv
+[0.908s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ament_index/resource_index/packages/ros2_homework_basic_package
+[0.909s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ros2_homework_basic_package/cmake/ros2_homework_basic_packageConfig.cmake
+[0.909s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ros2_homework_basic_package/cmake/ros2_homework_basic_packageConfig-version.cmake
+[0.909s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_basic_ws/install/ros2_homework_basic_package/share/ros2_homework_basic_package/package.xml
+[0.909s] Invoked command in '/home/hhl/Desktop/ros2/ros2_homework_basic_ws/build/ros2_homework_basic_package' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/local/bin/cmake --install /home/hhl/Desktop/ros2/ros2_homework_basic_ws/build/ros2_homework_basic_package

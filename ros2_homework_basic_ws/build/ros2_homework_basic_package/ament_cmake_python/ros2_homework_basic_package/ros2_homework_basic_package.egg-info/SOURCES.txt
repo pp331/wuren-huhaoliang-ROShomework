@@ -1,0 +1,7 @@
+setup.py
+ros2_homework_basic_package/__init__.py
+ros2_homework_basic_package/figure8_node.py
+ros2_homework_basic_package.egg-info/PKG-INFO
+ros2_homework_basic_package.egg-info/SOURCES.txt
+ros2_homework_basic_package.egg-info/dependency_links.txt
+ros2_homework_basic_package.egg-info/top_level.txt

@@ -1,0 +1,24 @@
+# ============================================================
+# 8字形乌龟控制 — 固定参数配置文件
+# ============================================================
+# 用法：
+#   ros2 launch ros2_homework_basic_package figure8.launch.py
+# 或者直接运行时指定：
+#   ros2 run ros2_homework_basic_package figure8_node \
+#     --ros-args --params-file src/ros2_homework_basic_package/config/figure8_params.yaml
+# ============================================================
+
+figure8_node:
+  ros__parameters:
+
+    # 线速度 (m/s)：乌龟前进的恒定速度
+    # 与 angular_velocity 共同决定圆半径：R = linear_velocity / angular_velocity
+    linear_velocity: 2.0
+
+    # 角速度 (rad/s)：乌龟转向的恒定速度（正值 = 逆时针，负值仅用于方向切换）
+    # 一个完整圆的时间：T = 2π / angular_velocity
+    angular_velocity: 1.5
+
+    # 循环次数：需要画几个完整的 8 字
+    # 0 表示无限循环（Ctrl+C 停止）
+    loop_count: 3

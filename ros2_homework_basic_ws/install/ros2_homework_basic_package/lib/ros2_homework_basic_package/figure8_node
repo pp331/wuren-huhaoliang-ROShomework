@@ -1,0 +1,7 @@
+#!/usr/bin/env python3
+"""figure8_node 可执行入口。"""
+
+import sys
+from ros2_homework_basic_package.figure8_node import main
+
+sys.exit(main())

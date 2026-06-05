@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/hhl/Desktop/ros2/ros2_homework_basic_ws/build/ros2_homework_basic_package/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

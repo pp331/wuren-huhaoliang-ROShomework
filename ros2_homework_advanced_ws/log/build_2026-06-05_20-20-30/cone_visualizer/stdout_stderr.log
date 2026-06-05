@@ -1,0 +1,77 @@
+CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- The C compiler identification is GNU 12.3.0
+-- The CXX compiler identification is GNU 12.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/build/cone_visualizer
+Built target ament_cmake_python_copy_cone_visualizer
+running egg_info
+creating cone_visualizer.egg-info
+writing cone_visualizer.egg-info/PKG-INFO
+writing dependency_links to cone_visualizer.egg-info/dependency_links.txt
+writing top-level names to cone_visualizer.egg-info/top_level.txt
+writing manifest file 'cone_visualizer.egg-info/SOURCES.txt'
+reading manifest file 'cone_visualizer.egg-info/SOURCES.txt'
+writing manifest file 'cone_visualizer.egg-info/SOURCES.txt'
+Built target ament_cmake_python_build_cone_visualizer_egg
+-- Install configuration: ""
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/environment/pythonpath.sh
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/environment/pythonpath.dsv
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer-0.0.1-py3.10.egg-info
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer-0.0.1-py3.10.egg-info/PKG-INFO
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer-0.0.1-py3.10.egg-info/SOURCES.txt
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer-0.0.1-py3.10.egg-info/top_level.txt
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer-0.0.1-py3.10.egg-info/dependency_links.txt
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer/__init__.py
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer/cone_visualizer_node.py
+Listing '/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer'...
+Compiling '/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer/__init__.py'...
+Compiling '/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer/cone_visualizer_node.py'...
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/lib/cone_visualizer/cone_visualizer_node
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/config
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/config/cone_viz.rviz
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/config/cone_viz_params.yaml
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/launch
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/launch/cone_visualizer.launch.py
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/ament_index/resource_index/package_run_dependencies/cone_visualizer
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/ament_index/resource_index/parent_prefix_path/cone_visualizer
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/environment/ament_prefix_path.sh
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/environment/ament_prefix_path.dsv
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/environment/path.sh
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/environment/path.dsv
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/local_setup.bash
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/local_setup.sh
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/local_setup.zsh
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/local_setup.dsv
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/package.dsv
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/ament_index/resource_index/packages/cone_visualizer
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/cmake/cone_visualizerConfig.cmake
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/cmake/cone_visualizerConfig-version.cmake
+-- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/package.xml

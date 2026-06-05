@@ -1,0 +1,83 @@
+[0.005s] Invoking command in '/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/build/cone_visualizer': AMENT_PREFIX_PATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/src/cone_visualizer -DCMAKE_INSTALL_PREFIX=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer
+[0.007s] CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.007s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.007s]   CMake.
+[0.007s] 
+[0.007s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.007s]   to tell CMake that the project requires at least <min> but has been updated
+[0.007s]   to work with policies introduced by <max> or earlier.
+[0.007s] 
+[0.008s] 
+[0.042s] -- The C compiler identification is GNU 12.3.0
+[0.091s] -- The CXX compiler identification is GNU 12.3.0
+[0.097s] -- Detecting C compiler ABI info
+[0.137s] -- Detecting C compiler ABI info - done
+[0.149s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.150s] -- Detecting C compile features
+[0.150s] -- Detecting C compile features - done
+[0.157s] -- Detecting CXX compiler ABI info
+[0.203s] -- Detecting CXX compiler ABI info - done
+[0.220s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.220s] -- Detecting CXX compile features
+[0.220s] -- Detecting CXX compile features - done
+[0.226s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.322s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[0.451s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.509s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.511s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.511s] -- Added test 'lint_cmake' to check CMake code style
+[0.512s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.513s] -- Added test 'xmllint' to check XML markup files
+[0.514s] -- Configuring done (0.5s)
+[0.518s] -- Generating done (0.0s)
+[0.519s] -- Build files have been written to: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/build/cone_visualizer
+[0.523s] Invoked command in '/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/build/cone_visualizer' returned '0': AMENT_PREFIX_PATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/src/cone_visualizer -DCMAKE_INSTALL_PREFIX=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer
+[0.523s] Invoking command in '/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/build/cone_visualizer': AMENT_PREFIX_PATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake --build /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/build/cone_visualizer -- -j12 -l12
+[0.539s] Built target ament_cmake_python_copy_cone_visualizer
+[0.698s] running egg_info
+[0.698s] creating cone_visualizer.egg-info
+[0.698s] writing cone_visualizer.egg-info/PKG-INFO
+[0.698s] writing dependency_links to cone_visualizer.egg-info/dependency_links.txt
+[0.699s] writing top-level names to cone_visualizer.egg-info/top_level.txt
+[0.699s] writing manifest file 'cone_visualizer.egg-info/SOURCES.txt'
+[0.700s] reading manifest file 'cone_visualizer.egg-info/SOURCES.txt'
+[0.700s] writing manifest file 'cone_visualizer.egg-info/SOURCES.txt'
+[0.718s] Built target ament_cmake_python_build_cone_visualizer_egg
+[0.721s] Invoked command in '/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/build/cone_visualizer' returned '0': AMENT_PREFIX_PATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake --build /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/build/cone_visualizer -- -j12 -l12
+[0.722s] Invoking command in '/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/build/cone_visualizer': AMENT_PREFIX_PATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake --install /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/build/cone_visualizer
+[0.723s] -- Install configuration: ""
+[0.723s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/environment/pythonpath.sh
+[0.723s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/environment/pythonpath.dsv
+[0.723s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer-0.0.1-py3.10.egg-info
+[0.724s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer-0.0.1-py3.10.egg-info/PKG-INFO
+[0.724s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer-0.0.1-py3.10.egg-info/SOURCES.txt
+[0.724s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer-0.0.1-py3.10.egg-info/top_level.txt
+[0.725s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer-0.0.1-py3.10.egg-info/dependency_links.txt
+[0.725s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer
+[0.725s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer/__init__.py
+[0.725s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer/cone_visualizer_node.py
+[0.748s] Listing '/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer'...
+[0.748s] Compiling '/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer/__init__.py'...
+[0.748s] Compiling '/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/local/lib/python3.10/dist-packages/cone_visualizer/cone_visualizer_node.py'...
+[0.752s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/lib/cone_visualizer/cone_visualizer_node
+[0.752s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/config
+[0.752s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/config/cone_viz.rviz
+[0.752s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/config/cone_viz_params.yaml
+[0.752s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/launch
+[0.752s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/launch/cone_visualizer.launch.py
+[0.752s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/ament_index/resource_index/package_run_dependencies/cone_visualizer
+[0.752s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/ament_index/resource_index/parent_prefix_path/cone_visualizer
+[0.752s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/environment/ament_prefix_path.sh
+[0.752s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/environment/ament_prefix_path.dsv
+[0.752s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/environment/path.sh
+[0.752s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/environment/path.dsv
+[0.752s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/local_setup.bash
+[0.753s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/local_setup.sh
+[0.753s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/local_setup.zsh
+[0.753s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/local_setup.dsv
+[0.753s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/package.dsv
+[0.753s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/ament_index/resource_index/packages/cone_visualizer
+[0.753s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/cmake/cone_visualizerConfig.cmake
+[0.753s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/cmake/cone_visualizerConfig-version.cmake
+[0.753s] -- Installing: /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/cone_visualizer/share/cone_visualizer/package.xml
+[0.754s] Invoked command in '/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/build/cone_visualizer' returned '0': AMENT_PREFIX_PATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hhl/Desktop/ros2/ros2_homework_advanced_ws/install/fsd_common_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake --install /home/hhl/Desktop/ros2/ros2_homework_advanced_ws/build/cone_visualizer

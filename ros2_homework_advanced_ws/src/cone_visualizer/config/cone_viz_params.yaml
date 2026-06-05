@@ -1,0 +1,21 @@
+# ============================================================
+# 锥桶可视化 — 固定参数配置文件
+# ============================================================
+# 用法：
+#   ros2 launch cone_visualizer cone_visualizer.launch.py
+# 或者单独运行时指定：
+#   ros2 run cone_visualizer cone_visualizer_node \
+#     --ros-args --params-file src/cone_visualizer/config/cone_viz_params.yaml
+# ============================================================
+
+cone_visualizer:
+  ros__parameters:
+
+    # Marker 球体直径 (m)
+    marker_scale: 0.3
+
+    # Marker 透明度 (0.0 全透明 ~ 1.0 不透明)
+    marker_alpha: 0.8
+
+    # Marker 生命周期 (秒)，0 表示永久显示
+    marker_lifetime: 0.0
